@@ -1,3 +1,5 @@
+Only push to the develop branch if you're confident that the changes work. Stage your work-in-progress on other branches.
+
 Please test both clean flash and OTA works before you push to PhoneLab develop branch. Here are the steps:
 
 - Find the latest release release version here: https://docs.google.com/spreadsheets/d/1_mfTQRBopVhhBvIo2xsw30r6FzsIWatBmLZCaFuEhdc/pubhtml
